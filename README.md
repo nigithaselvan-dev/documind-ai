@@ -308,7 +308,7 @@ The following checks were performed during development:
 
 ## Repository
 
-Add your GitHub repository URL here before submission.
+**GitHub Repository:** https://github.com/nigithaselvan-dev/documind-ai
 
 ## Demo
 
